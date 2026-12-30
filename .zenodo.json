@@ -1,0 +1,51 @@
+{
+  "title": "Exact Modular Irregularity Strength of Cartesian Products C_m [] H for Cubic Graphs with a Perfect Matching",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "description": "Self-contained proof, 41 archived product witnesses (12,964 vertices, 95,186 edges), and clean-room Python verification suite determining the exact modular irregularity strength ms(C_m [] H) = 1 + ceil((N - 1)/5) for the Cartesian product of a cycle C_m (m >= 4) with any finite simple cubic graph H having a perfect matching whenever 4 divides N = m|V(H)|, and confirming ms(C_m [] H) = infinity by the known parity obstruction when N = 2 (mod 4). The exact value is obtained via an explicit consecutive-sum edge labeling together with Lemma 2.2 of Baca, Muthugurupackiam, Kathiresan, and Ramya (2020), extending more generally to r-regular matched factors H (r >= 2). Priority Caveat: No priority claim is made for the ordinary irregularity strength s(C_m [] H). Every Cartesian product C_m [] H is a compound graph in the sense of Togni (2000, Discrete Math. 218, 235-243; Zbl 0944.05088), whose full text has not been read here; moreover, ordinary subcases including the 5-cube Q_5 = C_4 [] GP(4, 1) (s(Q_5) = 8, Ebert et al. 1990 / OEIS A373895) and toroidal grids C_m [] C_n (Togni 1997) were previously known.",
+  "keywords": [
+    "modular irregularity strength",
+    "irregularity strength",
+    "Cartesian product of graphs",
+    "cubic graphs",
+    "perfect matching",
+    "generalized Petersen graphs",
+    "graph labeling",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5614/ejgta.2020.8.2.19",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0012-365X(99)00305-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2612.38543",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.22342/jims.v32i1.2248",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.47443/dml.2024.041",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
